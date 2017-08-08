@@ -25,6 +25,6 @@ Cons:
 
 Something else to note is that an item that has been enchanted in the game with vanilla enchantments can still be enchanted once with the API's enchantment table as long as it has no existing enchantments from the API.
 
-## Download the .jar file
+## Download the .jar File
 (coming soon)
  
