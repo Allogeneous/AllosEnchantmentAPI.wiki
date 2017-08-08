@@ -46,3 +46,9 @@ String permission - the permission a player needs to interact with the given AEn
 float enchantmentTableWeight - the likelihood of an AEnchantment being applied from the AEnchantmet Table, the higher the better.
 
 AEnchantmentPlugin host - the AEnchantmentPlugin  that registered the AEnchantment.
+
+## AEnchantmentConfigData
+Simply where all the data from the AllosEnchantmentAPI config file is stored. Developers can access this data, but not modify it.
+
+## AEnchantmentPlugin 
+Instead of extending a JavaPlugin when writing your AEnchantmentPlugin you will extend from an AEnchantmentPlugin. The AEnchantment plugin lets your determine whether or not the API will auto generate globalIDs for your plugin or not. Note that all created AEnchantments must be added to the AEnchantmentPlugin's local AEnchantmentList using `getLocalAEnchantments()`.
