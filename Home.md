@@ -18,8 +18,13 @@ Pros:
 * Custom made Anvil GUI just for enchantments made with this API
 * Use the events in the Spigot API to add the enchantment effect
 * Several helpful utility methods
+* Flexible and robust API
 
 Cons:
 * Items that only have enchantments from this API will not have the Enchantment glow, this was done to avoid using NMS methods.
 
+Something else to note is that an item that has been enchanted in the game with vanilla enchantments can still be enchanted once with the API's enchantment table as long as it has no existing enchantments from the API.
+
+## Download the .jar file
+(coming soon)
  
