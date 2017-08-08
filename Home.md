@@ -1,4 +1,4 @@
-### Welcome to the AllosEnchantmentAPI wiki!
+# Welcome to the AllosEnchantmentAPI wiki!
 Click on a link below to get started.
 
 [Core](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Core) | [Events](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Events) | [Exceptions](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Exceptions) |[GUIs](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/GUIs) | [Listeners](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Listeners) | [Objects](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Objects) | [Utils](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Utils)
@@ -11,8 +11,10 @@ The AllosEnchantmentAPI is an API that is designed to work with the [Spigot](htt
 ## Features and Limits
 This API is built entirely on the Spigot API and does not use **any** NMS (net.minecraft.server) methods. This API will work on any Minecraft server version from 1.7.10 to 1.12+. 
 Pros:
--Create new enchantments with one line of code.
--Does not conflict with or interact with any vanilla Minecraft enchantment mechanics
+* Create new enchantments with one line of code.
+* Does not conflict with or interact with any vanilla Minecraft enchantment mechanics
+-
+-
 -Custom made Enchantment Table GUI just for enchantments made with this API
 -Custom made Anvil GUI just for enchantments made with this API
 -Use the events in the Spigot API to add the enchantment effect
