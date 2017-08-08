@@ -51,4 +51,7 @@ AEnchantmentPlugin host - the AEnchantmentPlugin  that registered the AEnchantme
 Simply where all the data from the AllosEnchantmentAPI config file is stored. Developers can access this data, but not modify it.
 
 ## AEnchantmentPlugin 
-Instead of extending a JavaPlugin when writing your AEnchantmentPlugin you will extend from an AEnchantmentPlugin. The AEnchantment plugin lets your determine whether or not the API will auto generate globalIDs for your plugin or not. Note that all created AEnchantments must be added to the AEnchantmentPlugin's local AEnchantmentList using `getLocalAEnchantments()`.
+Instead of extending a JavaPlugin when writing your AEnchantmentPlugin you will extend from an AEnchantmentPlugin. The AEnchantment plugin lets your determine whether or not the API will auto generate globalIDs for your plugin or not. Note that all created AEnchantments must be added to the AEnchantmentPlugin's local AEnchantmentList using the `getLocalAEnchantments()` method.
+
+## AllosEnchantsMain
+This is the main class of the API the only things stored in here of any use to developers are the command tag and the reload method.
