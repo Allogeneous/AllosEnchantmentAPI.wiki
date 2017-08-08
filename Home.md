@@ -13,13 +13,11 @@ This API is built entirely on the Spigot API and does not use **any** NMS (net.m
 Pros:
 * Create new enchantments with one line of code.
 * Does not conflict with or interact with any vanilla Minecraft enchantment mechanics
--
--
--Custom made Enchantment Table GUI just for enchantments made with this API
--Custom made Anvil GUI just for enchantments made with this API
--Use the events in the Spigot API to add the enchantment effect
--Several helpful utility methods
+* Custom made Enchantment Table GUI just for enchantments made with this API
+* Custom made Anvil GUI just for enchantments made with this API
+* Use the events in the Spigot API to add the enchantment effect
+* Several helpful utility methods
 Cons:
--Items that only have enchantments from this API will not have the Enchantment glow, this was done to avoid using NMS methods.
+* Items that only have enchantments from this API will not have the Enchantment glow, this was done to avoid using NMS methods.
 
  
