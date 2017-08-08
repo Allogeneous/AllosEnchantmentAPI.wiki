@@ -1,7 +1,7 @@
 # Welcome to the AllosEnchantmentAPI wiki!
 Click on a link below to get started.
 
-[Core](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Core) | [Events](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Events) | [Exceptions](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Exceptions) |[GUIs](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/GUIs) | [Listeners](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Listeners) | [Objects](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Objects) | [Utils](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Utils)
+[Core](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Core) | [Events](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Events) | [Exceptions](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Exceptions) |[GUIs](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/GUIs) | [Listeners](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Listeners) | [Objects](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Objects) | [Utils](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Utils) | [Your First AEnchantmentPlugin](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Your-First-AEnchantmentPlugin)
 
 This wiki is dedicated to providing you with in depth code examples and explanations of the AllosEnchantmentAPI plugin!
 
