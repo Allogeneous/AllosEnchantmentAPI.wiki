@@ -10,6 +10,7 @@ The AllosEnchantmentAPI is an API that is designed to work with the [Spigot](htt
 
 ## Features and Limits
 This API is built entirely on the Spigot API and does not use **any** NMS (net.minecraft.server) methods. This API will work on any Minecraft server version from 1.7.10 to 1.12+. 
+
 Pros:
 * Create new enchantments with one line of code.
 * Does not conflict with or interact with any vanilla Minecraft enchantment mechanics
@@ -17,6 +18,7 @@ Pros:
 * Custom made Anvil GUI just for enchantments made with this API
 * Use the events in the Spigot API to add the enchantment effect
 * Several helpful utility methods
+
 Cons:
 * Items that only have enchantments from this API will not have the Enchantment glow, this was done to avoid using NMS methods.
 
