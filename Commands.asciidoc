@@ -3,6 +3,7 @@
 
 This page is dedicated to explaining what is in the commands package of the AllosEnchantmentAPI library.
 ## AEnchantCommandListener
+
 This class contains all of the API's commands:
 * /aenchants help - lists a page of all the commands
 * /aenchants list <Page Number> - lists the STORAGE_NAMES of the AEnchantments (10 per page)
