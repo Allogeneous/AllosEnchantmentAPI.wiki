@@ -14,8 +14,8 @@ This class contains all of the API's commands
 * /aenchants disenchant <AEnchantment> - removes an AEnchantment form an item
 * /aenchants makebook <AEnchantment> <Level> - creates an enchanted book with the given AEnchantment and level
 * /aenchants hooks - lists all AEnchantmentPlugins currently hooked into the API
-* -/aenchants reload - reloads the API's config file
-* -/aenchants fullreload - reloads the whole server
+* /aenchants reload - reloads the API's config file
+* * /aenchants fullreload - reloads the whole server
 ## AEnchantmentTabCompleter
 Just the autocomplete class for the command listener.
 
