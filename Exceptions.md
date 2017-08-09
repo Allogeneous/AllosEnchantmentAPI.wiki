@@ -12,4 +12,5 @@ This is thrown when an AEnchantment is enchanted with a negative level.
 This is thrown when an AEnchantment has invalid characters in the name or STORAGE_NAME
 
 *Invalid characters are: ",", ".", ":", and, " " for the globalID.
+
 *Invalid characters are: ",", ".", and, ":" for the name and STORAGE_NAME.
