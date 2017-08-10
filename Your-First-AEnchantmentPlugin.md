@@ -8,8 +8,7 @@ This will work the same as a normal JavaPlugin but has a few extra steps.
 
 Now we need to make an AEnchantment, you can do this in the `onEnable()` method of your plugin.
 
-To make an AEnchantment we can do the following: to see what all the variables mean see [Core]
-(https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Core).
+To make an AEnchantment we can do the following: to see what all the variables mean see [Core](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki/Core).
 
 `AEnchantment tutorial = new AEnchantment("tutorial", "TUTORIAL", "Tutorial", new Material[]{Material.IRON_SWORD, Material.DIAMOND_SWORD}, 5, new AEnchantmentConflictPool(), "tutorialplugin.interact.tutorial", 0.05f, 0.75f, this);`
 
