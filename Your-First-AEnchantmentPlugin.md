@@ -45,11 +45,11 @@ Now comes the new part:
 
 Now we can do:
 
-`if(tutorial.canUsePermission(d, d.getItemInHand())){
+`if(tutorial.canUsePermission(d, d.getItemInHand())){`
 
-	d.sendMessage("hit");
+`	d.sendMessage("hit");`
 
- }`
+ `}`
 
 Now make sure to add the last 2 closing brackets and register your event listener and you should be good to go!
  
