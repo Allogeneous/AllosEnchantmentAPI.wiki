@@ -29,13 +29,13 @@ Events are handled the same way as they would be with any plugin. For the sake o
 
 All the basic stuff:
 
-`@EventHandeler
+`@EventHandeler`
 
-public void onEntityDamage(EntityDamageByEntityEvent e){
+`public void onEntityDamage(EntityDamageByEntityEvent e){`
 
-	if(e.getDamager() instanceof Player){
+	`if(e.getDamager() instanceof Player){`
 
-		Player d = (Player) e.getDamager();`
+		`Player d = (Player) e.getDamager();`
 
 Now comes the new part:
 
@@ -47,7 +47,7 @@ Now we can do:
 
 `if(tutorial.canUsePermission(d, d.getItemInHand())){`
 
-`	d.sendMessage("hit");`
+`d.sendMessage("hit");`
 
  `}`
 
