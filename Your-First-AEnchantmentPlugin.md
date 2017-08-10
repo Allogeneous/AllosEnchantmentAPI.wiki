@@ -33,7 +33,7 @@ All the basic stuff:
 
 `public void onEntityDamage(EntityDamageByEntityEvent e){`
 
-	`if(e.getDamager() instanceof Player){`
+	if(e.getDamager() instanceof Player){
 
 		`Player d = (Player) e.getDamager();`
 
