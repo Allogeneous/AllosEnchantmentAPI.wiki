@@ -24,4 +24,29 @@ And now:
 
 *Note that it is important to only call this method **AFTER** you create all your AEnchantments!
 
+## The Events Class
+Events are handled the same way as they would be with any plugin. For the sake of this demonstration, I will keep this short and simple. Lets make an event where if the player damages an entity with a sword with the tutorial AEnchantment, it sends the player a message.
+
+All the basic stuff:
+`@EventHandeler
+public void onEntityDamage(EntityDamageByEntityEvent e){
+	if(e.getDamager() instanceof Player){
+		Player d = (Player) e.getDamager();`
+
+Now comes the new part:
+
+`AEnchantment tutorial = AEnchantment.fromGlobalID("TutorialPlugin.toturial");`
+
+*Note that it might be better to pass the tutorial object that we created to this listener class but this is just a quick tutorial.
+
+Now we can do:
+
+`if(lifeLeach.canUsePermission(d, d.getItemInHand())){
+	d.sendMessage("hit");
+ }`
+
+Now make sure to add the last 2 closing brackets and register your event listener and you should be good to go!
+ 
+
+
 
