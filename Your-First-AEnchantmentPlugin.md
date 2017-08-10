@@ -28,9 +28,13 @@ And now:
 Events are handled the same way as they would be with any plugin. For the sake of this demonstration, I will keep this short and simple. Lets make an event where if the player damages an entity with a sword with the tutorial AEnchantment, it sends the player a message.
 
 All the basic stuff:
+
 `@EventHandeler
+
 public void onEntityDamage(EntityDamageByEntityEvent e){
+
 	if(e.getDamager() instanceof Player){
+
 		Player d = (Player) e.getDamager();`
 
 Now comes the new part:
@@ -42,7 +46,9 @@ Now comes the new part:
 Now we can do:
 
 `if(lifeLeach.canUsePermission(d, d.getItemInHand())){
+
 	d.sendMessage("hit");
+
  }`
 
 Now make sure to add the last 2 closing brackets and register your event listener and you should be good to go!
