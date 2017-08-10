@@ -33,10 +33,7 @@ All the basic stuff:
 
 `public void onEntityDamage(EntityDamageByEntityEvent e){`
 
-	if(e.getDamager() instanceof Player){
-
-		`Player d = (Player) e.getDamager();`
-
+	
 Now comes the new part:
 
 `AEnchantment tutorial = AEnchantment.fromGlobalID("TutorialPlugin.toturial");`
