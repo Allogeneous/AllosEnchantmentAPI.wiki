@@ -30,6 +30,7 @@ Events are handled the same way as they would be with any plugin. For the sake o
 All the basic stuff:
 
 `
+
 @EventHandeler
 
 public void onEntityDamage(EntityDamageByEntityEvent e){
