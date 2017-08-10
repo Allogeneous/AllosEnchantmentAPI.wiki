@@ -29,9 +29,7 @@ Events are handled the same way as they would be with any plugin. For the sake o
 
 All the basic stuff:
 
-`
-
-@EventHandeler
+`@EventHandeler
 
 public void onEntityDamage(EntityDamageByEntityEvent e){
 
@@ -47,7 +45,7 @@ Now comes the new part:
 
 Now we can do:
 
-`if(lifeLeach.canUsePermission(d, d.getItemInHand())){
+`if(tutorial.canUsePermission(d, d.getItemInHand())){
 
 	d.sendMessage("hit");
 
