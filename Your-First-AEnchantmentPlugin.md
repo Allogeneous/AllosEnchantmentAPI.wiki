@@ -33,6 +33,10 @@ All the basic stuff:
 
 `public void onEntityDamage(EntityDamageByEntityEvent e){`
 
+`if(e.getDamager() instanceof Player){`
+
+		
+
 	
 Now comes the new part:
 
