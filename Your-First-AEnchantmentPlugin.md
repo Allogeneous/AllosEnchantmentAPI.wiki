@@ -49,9 +49,13 @@ Now we can do:
 
 `d.sendMessage("hit");`
 
- `}`
+`}`
 
-Now make sure to add the last 2 closing brackets and register your event listener and you should be good to go!
+`}`
+
+`}`
+
+Now make sure to register your event listener and you should be good to go!
  
 
 
