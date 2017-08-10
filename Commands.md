@@ -1,4 +1,3 @@
-# Commands
 [Home](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki)
 
 This page is dedicated to explaining what is in the commands package of the AllosEnchantmentAPI library.
