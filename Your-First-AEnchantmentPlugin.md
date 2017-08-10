@@ -35,8 +35,7 @@ All the basic stuff:
 
 `if(e.getDamager() instanceof Player){`
 
-		
-
+`Player d = (Player) e.getDamager();`		
 	
 Now comes the new part:
 
