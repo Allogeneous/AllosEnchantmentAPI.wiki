@@ -1,3 +1,6 @@
+# Your First AEnchantmentPlugin
+[Home](https://github.com/Allogeneous/AllosEnchantmentAPI/wiki)
+
 This tutorial will assume that you have knowledge of setting up external jars and have a basic knowledge of Java.
 ## The Main Class
 The first thing we are going to to with the main class is make sure that it extends AEnchantmentPlugin, like so:
